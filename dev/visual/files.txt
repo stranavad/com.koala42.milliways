@@ -1,0 +1,44 @@
+size 1440 900
+wait 500
+key cmd-k
+type web-1 files
+key enter
+wait 2000
+shot 40-files
+click 380 383
+wait 200
+shot 41-selected
+drag 380 343 1100 700
+wait 200
+shot 42-dragging-file
+move 1000 200
+shot 43-over-folder
+move 1100 700
+drop 1100 700
+wait 500
+shot 44-conflict
+click 684 477
+wait 200
+shot 44b-after
+drag 380 383 1100 700
+drop 1100 700
+wait 120
+shot 44c-progress
+wait 1500
+click 1000 800
+wait 100
+key cmd-a
+wait 100
+shot 45-uploaded
+double 1000 385
+wait 3500
+shot 46-edited
+key cmd-w
+wait 300
+shot 47-close-asks
+key tab
+wait 100
+shot 48-tab-in-dialog
+key tab
+key tab
+shot 49-tab-around

@@ -1,0 +1,54 @@
+[package]
+name = "milliways"
+version = "0.1.0"
+edition = "2024"
+description = "SSH client with file transfer, Tailscale and sync between computers"
+license = "AGPL-3.0-or-later"
+publish = false
+
+[dependencies]
+alacritty_terminal = "0.26.0"
+anyhow = "1.0.105"
+getrandom = "0.4.4"
+glob = "0.3.4"
+futures = "0.3.34"
+gpui = "0.3.0"
+gpui_platform = { version = "0.3.0", features = ["font-kit", "runtime_shaders", "wayland", "x11"] }
+keyring-core = "1.1.0"
+libc = "0.2.192"
+russh = "0.67.1"
+russh-sftp = { version = "4.0.0", features = ["raw-string"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.24"
+snow = "0.10.3"
+spake2 = "0.4.0"
+tokio = { version = "1.55.0", features = ["rt-multi-thread", "net", "sync", "macros", "time", "io-util", "process", "fs"] }
+tokio-util = { version = "0.7.20", features = ["rt", "io"] }
+uuid = { version = "1.30.0", features = ["v4", "v5"] }
+zeroize = { version = "1.9.2", features = ["serde"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+block2 = "0.6.2"
+objc2 = "0.6.5"
+objc2-app-kit = "0.3.2"
+objc2-foundation = "0.3.2"
+objc2-uniform-type-identifiers = "0.3.2"
+apple-native-keyring-store = { version = "1.0.3", features = ["keychain"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+zbus-secret-service-keyring-store = { version = "2.0.0", features = ["crypto-rust"] }
+
+[dev-dependencies]
+gpui = { version = "0.3.0", features = ["test-support"] }
+rand = "0.10.5"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = true
+
+[lints.clippy]
+ignore_without_reason = "warn"
+redundant_clone = "warn"
+undocumented_unsafe_blocks = "warn"

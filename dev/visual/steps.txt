@@ -1,0 +1,49 @@
+size 1440 900
+wait 800
+shot 01-start
+hover 100 170
+shot 02-row-hover
+key cmd-k
+wait 200
+shot 03-search-empty
+type web
+wait 200
+shot 04-search
+key enter
+wait 1800
+type PS1='deploy@web-1:~$ '; clear
+key enter
+wait 300
+type uname -s; seq 5
+key enter
+wait 300
+shot 05-terminal
+key cmd-d
+wait 300
+shot 06-split-menu
+type db
+key enter
+wait 2000
+type PS1='deploy@db-1:~$ '; clear
+key enter
+wait 300
+shot 07-two
+key cmd-p
+wait 300
+shot 08-snippets-menu
+key escape
+wait 100
+drag 100 195 600 700
+shot 09-drag-server
+drop 600 700
+wait 700
+shot 10-three
+drag 854 300 600 300
+shot 11-border
+drop 600 300
+wait 200
+shot 12-moved
+click 40 600
+key cmd-b
+wait 200
+shot 13-without-list

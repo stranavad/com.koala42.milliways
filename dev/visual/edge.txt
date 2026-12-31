@@ -1,0 +1,77 @@
+size 900 600
+wait 800
+shot 50-start
+key cmd-k
+type crm
+key escape
+key cmd-k
+type customer
+wait 200
+shot 51-search
+key enter
+wait 2200
+shot 52-terminal
+key cmd-b
+wait 200
+shot 53-list-over
+drag 100 330 700 300
+shot 53b-drag-from-list
+move 100 300
+key escape
+drop 100 300
+key cmd-d
+wait 200
+shot 54-split-menu
+type node-1
+key enter
+wait 1500
+shot 55-two
+key cmd-k
+type customer files
+key enter
+wait 2000
+shot 56-files
+key cmd-k
+type manage snip
+key enter
+wait 400
+shot 57-snippets
+key cmd-k
+type edit cust
+key enter
+wait 500
+shot 58-edit
+key cmd-k
+type customer ports
+key enter
+wait 2500
+shot 59-ports
+click 65 227
+wait 500
+hover 700 267
+wait 100
+shot 59b-port-on
+click 830 267
+wait 150
+shot 59c-change-port
+key escape
+key cmd-,
+wait 300
+shot 60-settings
+key cmd-k
+type customer
+wait 100
+shot 61-search-many
+key escape
+key cmd-k
+type sett
+key enter
+click 780 130
+key cmd-b
+wait 100
+key down
+key down
+key down
+key down
+wait 100
+shot 62-list-by-keyboard

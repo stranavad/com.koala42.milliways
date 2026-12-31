@@ -1,0 +1,99 @@
+{
+ "version": 2,
+ "hosts": [
+  {
+   "id": "l1",
+   "name": "customer-relationship-management-production-europe-west-frontend-replica-number-12",
+   "group": "A group whose name does not fit into the list of servers either",
+   "addresses": [
+    "very-long-subdomain.of-a-server.somewhere-in.europe.example.com"
+   ],
+   "user": "a-long-user-name",
+   "jump": "l2",
+   "updated_at": 1
+  },
+  {
+   "id": "l2",
+   "name": "žluťoučký kůň 🐎 服务器",
+   "group": "Production",
+   "addresses": [
+    "10.0.4.11"
+   ],
+   "user": "deploy",
+   "updated_at": 1
+  },
+  {
+   "id": "l3",
+   "name": "x",
+   "addresses": [
+    "2001:db8:1234:5678:9abc:def0:1234:5678"
+   ],
+   "port": 2222,
+   "updated_at": 1
+  },
+  {
+   "id": "u1",
+   "name": "unknown",
+   "group": "States",
+   "addresses": [
+    "unknown.example.com"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "u2",
+   "name": "changed",
+   "group": "States",
+   "addresses": [
+    "changed.example.com"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "u3",
+   "name": "locked",
+   "group": "States",
+   "addresses": [
+    "locked.example.com"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "u4",
+   "name": "password",
+   "group": "States",
+   "addresses": [
+    "password.example.com"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "e1",
+   "name": "home server",
+   "group": "States",
+   "addresses": [
+    "192.168.50.5"
+   ],
+   "exit_node": "nas.example.ts.net",
+   "updated_at": 1
+  },
+  {
+   "id": "e2",
+   "name": "client portal",
+   "group": "States",
+   "addresses": [
+    "portal.example.com"
+   ],
+   "exit_node": "office-pi.example.ts.net",
+   "updated_at": 1
+  }
+ ],
+ "snippets": [
+  {
+   "id": "s1",
+   "name": "A snippet with a name that goes on and on and on until it does not fit anywhere",
+   "command": "for file in /var/log/nginx/*.log; do\n  echo \"$file\" && tail -n 200 \"$file\" | grep -v healthcheck | awk '{print $1, $7, $9}' | sort | uniq -c | sort -rn | head\ndone",
+   "updated_at": 1
+  }
+ ]
+}

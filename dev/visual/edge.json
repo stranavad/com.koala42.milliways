@@ -1,0 +1,214 @@
+{
+ "version": 2,
+ "hosts": [
+  {
+   "id": "l1",
+   "name": "customer-relationship-management-production-europe-west-frontend-replica-number-12",
+   "group": "A group whose name does not fit into the list of servers either",
+   "addresses": [
+    "very-long-subdomain.of-a-server.somewhere-in.europe.example.com"
+   ],
+   "user": "a-long-user-name",
+   "jump": "l2",
+   "updated_at": 1
+  },
+  {
+   "id": "l2",
+   "name": "žluťoučký kůň 🐎 服务器",
+   "group": "Production",
+   "addresses": [
+    "10.0.4.11"
+   ],
+   "user": "deploy",
+   "updated_at": 1
+  },
+  {
+   "id": "l3",
+   "name": "x",
+   "addresses": [
+    "2001:db8:1234:5678:9abc:def0:1234:5678"
+   ],
+   "port": 2222,
+   "updated_at": 1
+  },
+  {
+   "id": "u1",
+   "name": "unknown",
+   "group": "States",
+   "addresses": [
+    "unknown.example.com"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "u2",
+   "name": "changed",
+   "group": "States",
+   "addresses": [
+    "changed.example.com"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "u3",
+   "name": "locked",
+   "group": "States",
+   "addresses": [
+    "locked.example.com"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "u4",
+   "name": "password",
+   "group": "States",
+   "addresses": [
+    "password.example.com"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m1",
+   "name": "node-1",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.1"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m2",
+   "name": "node-2",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.2"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m3",
+   "name": "node-3",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.3"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m4",
+   "name": "node-4",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.4"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m5",
+   "name": "node-5",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.5"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m6",
+   "name": "node-6",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.6"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m7",
+   "name": "node-7",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.7"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m8",
+   "name": "node-8",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.8"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m9",
+   "name": "node-9",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.9"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m10",
+   "name": "node-10",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.10"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m11",
+   "name": "node-11",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.11"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m12",
+   "name": "node-12",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.12"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m13",
+   "name": "node-13",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.13"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m14",
+   "name": "node-14",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.14"
+   ],
+   "updated_at": 1
+  },
+  {
+   "id": "m15",
+   "name": "node-15",
+   "group": "Many",
+   "addresses": [
+    "10.1.0.15"
+   ],
+   "updated_at": 1
+  }
+ ],
+ "snippets": [
+  {
+   "id": "s1",
+   "name": "A snippet with a name that goes on and on and on until it does not fit anywhere",
+   "command": "for file in /var/log/nginx/*.log; do\n  echo \"$file\" && tail -n 200 \"$file\" | grep -v healthcheck | awk '{print $1, $7, $9}' | sort | uniq -c | sort -rn | head\ndone",
+   "updated_at": 1
+  }
+ ]
+}

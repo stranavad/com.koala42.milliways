@@ -1,0 +1,26 @@
+size 1440 900
+wait 800
+click 60 751
+wait 1200
+shot 70-projects
+click 380 40
+wait 700
+type acme-shop
+key enter
+wait 1200
+shot 71-machines
+type x
+wait 100
+key cmd-k
+type web-1 ports
+key enter
+wait 3000
+shot 72-containers
+click 330 226
+wait 900
+shot 73-on
+key cmd-k
+type open ports
+key enter
+wait 500
+shot 74-open-ports

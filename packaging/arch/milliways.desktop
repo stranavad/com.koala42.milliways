@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Milliways
+GenericName=SSH Client
+Comment=Connect to servers over SSH
+Exec=milliways
+Icon=milliways
+Terminal=false
+Categories=Network;RemoteAccess;
+Keywords=ssh;sftp;terminal;server;
+StartupWMClass=milliways

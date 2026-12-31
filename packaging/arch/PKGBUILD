@@ -1,0 +1,40 @@
+# Builds the checkout this file is in: run `makepkg -si` in this folder.
+pkgname=milliways
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='SSH client with file transfer, Tailscale and sync between computers'
+arch=('x86_64' 'aarch64')
+license=('AGPL-3.0-or-later' 'OFL-1.1')
+depends=('fontconfig' 'freetype2' 'gcc-libs' 'glibc' 'libxcb' 'libxkbcommon' 'libxkbcommon-x11'
+         'openssh' 'vulkan-icd-loader' 'wayland')
+makedepends=('cargo' 'cmake')
+optdepends=('tailscale: peers and exit nodes'
+            'org.freedesktop.secrets: saving passwords'
+            'vulkan-driver: drawing on the GPU'
+            'xdg-desktop-portal: file dialogs')
+# C code in the dependencies does not link with makepkg's LTO flags.
+options=('!lto' '!debug')
+
+_root=$startdir/../..
+
+pkgver() {
+    sed -n 's/^version = "\(.*\)"/\1/p' "$_root/Cargo.toml"
+}
+
+prepare() {
+    cd "$_root"
+    cargo fetch --locked
+}
+
+build() {
+    cd "$_root"
+    CARGO_TARGET_DIR=target cargo build --release --frozen
+}
+
+package() {
+    cd "$_root"
+    install -Dm755 target/release/milliways -t "$pkgdir/usr/bin"
+    install -Dm644 packaging/arch/milliways.desktop -t "$pkgdir/usr/share/applications"
+    install -Dm644 packaging/icon.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/milliways.svg"
+    install -Dm644 LICENSE assets/fonts/*-OFL.txt -t "$pkgdir/usr/share/licenses/$pkgname"
+}

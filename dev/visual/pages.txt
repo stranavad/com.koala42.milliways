@@ -1,0 +1,74 @@
+size 1440 900
+wait 800
+click 40 783
+wait 300
+shot 20-snippets
+click 60 814
+wait 900
+shot 21-sync
+click 60 845
+wait 500
+shot 22-settings
+click 1000 128
+wait 200
+shot 23-blue
+click 60 752
+wait 400
+shot 24-open-ports
+key cmd-n
+wait 700
+shot 25-new-server
+key escape
+wait 200
+hover 100 338
+wait 100
+shot 26-row-actions
+key tab
+key tab
+shot 27-tab-to-button
+key cmd-n
+wait 300
+key tab
+key tab
+key tab
+key tab
+key tab
+key tab
+key tab
+key tab
+key tab
+key tab
+wait 100
+shot 28-tab-in-form
+key down
+wait 200
+shot 29-select-open
+key escape
+type x
+key escape
+wait 200
+key cmd-n
+wait 200
+type 10.0.0.9
+key cmd-,
+wait 200
+key cmd-n
+wait 200
+shot 29b-draft-kept
+key tab
+key tab
+key tab
+key tab
+key down
+wait 150
+shot 29c-groups
+type Ho
+wait 150
+shot 29d-new-group
+key escape
+size 1900 1100
+wait 500
+shot 29e-form-wide
+size 900 600
+wait 500
+shot 29f-form-low

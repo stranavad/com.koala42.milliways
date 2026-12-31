@@ -1,0 +1,6 @@
+{"version":2,"hosts":[
+{"id":"h1","name":"web-1","group":"Production","addresses":["10.0.4.11","web-1.example.ts.net"],"user":"deploy","updated_at":1,"forwards":[{"local_port":18080,"remote_host":"localhost","remote_port":80}]},
+{"id":"h2","name":"db-1","group":"Production","addresses":["10.0.4.20"],"user":"deploy","port":2222,"jump":"h1","updated_at":1},
+{"id":"h3","name":"home server","group":"Home","addresses":["192.168.50.5","nas.example.ts.net"],"user":"me","updated_at":1},
+{"id":"h4","name":"client portal","addresses":["portal.example.com"],"exit_node":"office-pi.example.ts.net","updated_at":1}],
+"snippets":[{"id":"s1","name":"Follow nginx log","command":"journalctl -fu nginx","updated_at":1},{"id":"s2","name":"Disk usage","command":"du -xhd1 / | sort -h","updated_at":1},{"id":"s3","name":"Update and reboot","command":"sudo pacman -Syu && sudo reboot","updated_at":1}]}
